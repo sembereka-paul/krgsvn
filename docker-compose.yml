@@ -1,0 +1,13 @@
+version: "3"
+services:
+  pgvetor:
+    image: pgvector/pgvector:pg18-trixie
+    ports:
+      - 5432:5432
+    environment:
+      POSTGRES_PASSWORD: "pass"
+      POSTGRES_USER: "postgres"
+    networks:
+        - intranet
+networks:
+  intranet:
